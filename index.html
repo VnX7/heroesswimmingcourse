@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heroes Swimming Courses (HSC) — #BeAHeroInWater</title>
+  <meta name="description" content="Heroes Swimming Courses (HSC) menghadirkan layanan les renang privat yang aman, menyenangkan, dan terarah langsung di kolam renang pribadi atau apartemen Anda. Didirikan sejak 2020 oleh Head Coach Bryan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand">
+        <div class="brand-mark">
+          <!-- Jika sudah ada file logo asli, simpan di assets/logo.png -->
+          <img
+            src="assets/logo.png"
+            alt="Logo Heroes Swimming Courses"
+            class="brand-logo-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+          />
+          <svg class="brand-logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" fill="#FFFFFF" stroke="#1366D6" stroke-width="2.5"/>
+            <circle cx="32" cy="32" r="26" fill="#FFFFFF" stroke="#0B2545" stroke-width="1"/>
+            <text x="32" y="13.5" text-anchor="middle" fill="#0B2545" font-family="Plus Jakarta Sans, sans-serif" font-size="5.3" font-weight="800" letter-spacing="0.5">HEROES</text>
+            <text x="32" y="19" text-anchor="middle" fill="#1366D6" font-family="Plus Jakarta Sans, sans-serif" font-size="4.3" font-weight="700" letter-spacing="0.4">SWIMMING COURSES</text>
+            <!-- Swimmer silhouette -->
+            <circle cx="32" cy="27.5" r="3.2" fill="#0B2545"/>
+            <path d="M16 33.5C21 29.5 26 29.5 32 32.5C38 29.5 43 29.5 48 33.5" stroke="#0B2545" stroke-width="2.6" stroke-linecap="round"/>
+            <!-- Blue water waves at bottom -->
+            <path d="M10 40C15 37 21 37 26 40C31 43 37 43 42 40C47 37 51 37 54 39.5V43C54 51.8 44.2 58 32 58C19.8 58 10 51.8 10 43V40Z" fill="#1366D6"/>
+            <path d="M12 45C17 42.5 22 42.5 27 45C32 47.5 37 47.5 42 45C46 43 49.5 43 52 44.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">HEROES</span>
+          <span class="brand-sub">Swimming Courses</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#program">Program</a>
+        <a href="#pelatih">Tim Pelatih</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak" class="nav-cta">Konsultasi</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero has-bg-photo" id="hero">
+      <img src="assets/activities/bg-1.jpg" alt="" class="section-bg-photo" aria-hidden="true" onerror="this.style.display='none'" />
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="badge badge-light">#BeAHeroInWater</span>
+            <span class="badge badge-outline">Terafiliasi Akuatik Indonesia</span>
+          </div>
+
+          <h1>Les Renang Privat, Aman &amp; Terarah di Kolam Pribadi Anda</h1>
+          <p class="hero-lead">
+            <strong>Heroes Swimming Courses (HSC)</strong> menghadirkan pelatih profesional langsung ke kolam renang pribadi atau apartemen Anda. Membangun teknik dasar yang kuat, keberanian di air, dan karakter disiplin sejak dini.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/6285775622081?text=Halo%20Heroes%20Swimming%20Courses%2C%20saya%20ingin%20konsultasi%20program%20les%20renang." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              Konsultasi via WhatsApp
+            </a>
+            <a href="#program" class="btn btn-secondary">Lihat Kurikulum Program</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">250+</span>
+              <span class="stat-label">Murid Aktif</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">500+</span>
+              <span class="stat-label">Murid Bergabung</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">Pelatih Profesional</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">2020</span>
+              <span class="stat-label">Berdiri Sejak Des</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-stack">
+            <div class="visual-card main-card">
+              <div class="visual-card-header">
+                <span class="pill-live">Exclusive Home Service</span>
+                <span class="pill-year">Est. Dec 2020</span>
+              </div>
+              <h3>Kurikulum Bertahap &amp; Berbasis Keselamatan</h3>
+              <p>Dipimpin langsung oleh <strong>Head Coach Bryan</strong> bersama tim pelatih bersertifikat yang telah lulus pelatihan resmi HSC.</p>
+              <ul class="visual-checklist">
+                <li>Pendampingan personal sesuai pace murid</li>
+                <li>Fokus water safety &amp; teknik renang yang benar</li>
+                <li>Laporan perkembangan &amp; komunikasi aktif orang tua</li>
+              </ul>
+              <div class="class-formats">
+                <span>Pilihan Kelas:</span>
+                <div class="format-tags">
+                  <em>Private</em>
+                  <em>Semi Private</em>
+                  <em>Group</em>
+                  <em>Adult</em>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0,48 C240,95 480,5 720,48 C960,91 1200,15 1440,52 L1440,90 L0,90 Z" fill="#ffffff"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- About Us & Latar Belakang -->
+    <section class="section has-bg-photo" id="tentang">
+      <img src="assets/activities/bg-5.jpg" alt="" class="section-bg-photo section-bg-photo-light" loading="lazy" decoding="async" aria-hidden="true" onerror="this.style.display='none'" />
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Us — HeroSquad</span>
+          <h2>Perjalanan Membangun Kepercayaan di Air</h2>
+          <p>Dari dedikasi pelatihan personal hingga menjadi komunitas belajar renang yang dipercaya ratusan keluarga.</p>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="story-card reveal">
+            <div class="story-step">01</div>
+            <h3>The Vision</h3>
+            <p>Didirikan Desember 2020 oleh <strong>Coach Bryan</strong>, HSC bermula dari dedikasi untuk menciptakan pelatihan renang yang personal. Dengan hanya beberapa murid di awal, Coach Bryan fokus membangun teknik dasar yang kuat bagi setiap peserta.</p>
+          </article>
+
+          <article class="story-card reveal">
+            <div class="story-step">02</div>
+            <h3>The Growth</h3>
+            <p>Kepercayaan orang tua membawa HSC berkembang pesat. Saat ini, kami telah membimbing lebih dari <strong>250 murid aktif</strong> dan lebih dari <strong>500 murid</strong> yang pernah bergabung—bukti bahwa metode pembelajaran kami efektif dan dipercaya banyak keluarga.</p>
+          </article>
+
+          <article class="story-card reveal">
+            <div class="story-step">03</div>
+            <h3>The Team</h3>
+            <p>Di bawah kepemimpinan Coach Bryan sebagai Owner &amp; Head Coach, HSC diperkuat oleh tim pelatih profesional yang siap menghadirkan layanan les renang yang aman, fun, dan terarah langsung di kolam renang pribadi Anda.</p>
+          </article>
+        </div>
+
+        <!-- Latar Belakang & Manfaat -->
+        <div class="background-benefits-grid">
+          <div class="bg-card reveal">
+            <span class="eyebrow">Latar Belakang</span>
+            <h3>Renang Adalah Keterampilan Hidup (Life Skill)</h3>
+            <p>Renang sering dianggap hanya aktivitas rekreasi. Padahal, ini merupakan keterampilan hidup penting yang perlu dimiliki sejak dini. Kemampuan berada di air dengan aman membantu anak memahami lingkungannya, mengurangi rasa takut, serta membangun kepercayaan diri secara bertahap.</p>
+            <p>Tidak semua anak langsung nyaman di air. Karena itu dibutuhkan pendampingan, metode bertahap, dan suasana belajar yang positif. Melalui latihan terarah dan konsisten, peserta belajar teknik berenang sekaligus berani mencoba, disiplin, dan percaya pada proses.</p>
+          </div>
+
+          <div class="benefits-card reveal">
+            <span class="eyebrow">Manfaat Latihan Rutin</span>
+            <h3>7 Manfaat Utama Bagi Murid</h3>
+            <ul class="benefits-list">
+              <li><span class="check-icon">✓</span> Meningkatkan kesehatan jantung dan paru-paru</li>
+              <li><span class="check-icon">✓</span> Melatih kekuatan dan koordinasi seluruh tubuh</li>
+              <li><span class="check-icon">✓</span> Meningkatkan stamina serta daya tahan fisik</li>
+              <li><span class="check-icon">✓</span> Mengurangi rasa takut air dan membangun <em>water confidence</em></li>
+              <li><span class="check-icon">✓</span> Melatih fokus, disiplin, dan keberanian</li>
+              <li><span class="check-icon">✓</span> Membentuk rasa percaya diri anak</li>
+              <li><span class="check-icon">✓</span> Menjadi keterampilan keselamatan dasar (<em>water safety</em>)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section section-soft has-bg-photo" id="keunggulan">
+      <img src="assets/activities/bg-2.jpg" alt="" class="section-bg-photo section-bg-photo-light" loading="lazy" decoding="async" aria-hidden="true" onerror="this.style.display='none'" />
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Why Choose Us?</span>
+          <h2>Mengapa Memilih Heroes Swimming Courses?</h2>
+          <p>Kombinasi kenyamanan latihan di rumah, standar pelatih tersertifikasi, dan kurikulum yang berfokus pada keselamatan.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3>Exclusive Home Service</h3>
+            <p>Pelatih profesional kami datang langsung ke kolam renang pribadi atau apartemen Anda.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15l-2 5l2-1l2 1l-2-5z"/><circle cx="12" cy="8" r="5"/></svg>
+            </div>
+            <h3>Professional Coaches</h3>
+            <p>Seluruh tim pelatih telah lulus pelatihan resmi dan evaluasi standar Heroes Swimming Courses.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3>Structured Schedule</h3>
+            <p>Jadwal latihan tetap dan teratur untuk memastikan progres belajar anak yang lebih disiplin dan konsisten.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Safety &amp; Trust</h3>
+            <p>Kurikulum berbasis keselamatan yang telah dipercaya oleh ratusan keluarga dan murid aktif.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visi, Misi & Tujuan -->
+    <section class="section section-navy has-bg-photo" id="visi-misi">
+      <img src="assets/activities/bg-3.jpg" alt="" class="section-bg-photo" loading="lazy" decoding="async" aria-hidden="true" onerror="this.style.display='none'" />
+      <div class="container">
+        <div class="visi-box reveal">
+          <span class="badge badge-light">VISI KAMI</span>
+          <h2>"Menjadi tempat belajar renang yang aman dan menyenangkan untuk mengembangkan potensi kemampuan semua gaya renang, sekaligus membangun kepercayaan diri anak melalui proses bertahap bersama coach."</h2>
+        </div>
+
+        <div class="misi-tujuan-grid">
+          <div class="misi-panel reveal">
+            <h3>Misi Heroes Swimming Courses</h3>
+            <ol class="misi-list">
+              <li>Memberikan pembelajaran renang yang terarah sesuai usia dan kemampuan anak.</li>
+              <li>Mendampingi anak mengenal air secara bertahap tanpa tekanan.</li>
+              <li>Mengajarkan teknik dasar renang yang benar sekaligus kebiasaan <em>water safety</em>.</li>
+              <li>Membangun karakter berani, disiplin, dan percaya diri melalui proses latihan.</li>
+              <li>Menjalin komunikasi aktif dengan orang tua mengenai perkembangan anak.</li>
+            </ol>
+          </div>
+
+          <div class="tujuan-panel reveal">
+            <h3>Tujuan Pembelajaran</h3>
+            <p>Tujuan dari Heroes Swimming Courses adalah memberikan pembelajaran renang yang aman, bertahap, dan terstruktur bagi setiap murid—membantu mereka mengenal air dengan baik, menguasai teknik dasar renang, serta memiliki keterampilan keselamatan air (<em>water safety</em>).</p>
+            <p>Kami ingin menjadi tempat belajar yang suportif dan menyenangkan, di mana setiap murid berkembang sesuai <em>pace</em>-nya masing-masing dengan pendampingan coach.</p>
+            <div class="tujuan-highlight">
+              <strong>Dari Pemula hingga Kompetisi:</strong> Melalui latihan rutin, murid berkembang dari berani masuk air, mengapung, hingga mampu berenang mandiri. Sebagian murid juga mengikuti <em>fun swimming</em> dan kompetisi sebagai bentuk apresiasi proses belajar.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="section has-bg-photo" id="program">
+      <img src="assets/activities/bg-6.jpg" alt="" class="section-bg-photo section-bg-photo-light" loading="lazy" decoding="async" aria-hidden="true" onerror="this.style.display='none'" />
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Programs</span>
+          <h2>Kurikulum Berjenjang Sesuai Kemampuan</h2>
+          <p>Setiap peserta dibimbing bertahap mulai dari adaptasi air hingga penyempurnaan empat gaya renang.</p>
+        </div>
+
+        <div class="programs-grid">
+          <!-- Beginner -->
+          <article class="program-card reveal">
+            <div class="program-top">
+              <span class="program-level">Level 01</span>
+              <h3>Beginner</h3>
+              <p class="program-focus">Fokus: Adaptasi Air &amp; Kontrol Tubuh</p>
+            </div>
+            <p class="program-desc">Ditujukan untuk peserta yang belum terbiasa berada di air. Tujuannya membangun rasa aman di kolam serta menghilangkan refleks panik saat wajah dan tubuh terkena air.</p>
+            <div class="program-syllabus">
+              <h4>Yang Dipelajari:</h4>
+              <ul>
+                <li>Adaptasi air (masuk kolam dengan nyaman)</li>
+                <li>Kontrol napas &amp; bubble di air</li>
+                <li>Floating telentang &amp; tengkurap</li>
+                <li>Meluncur (<em>gliding</em>)</li>
+                <li>Gerakan kaki dasar (<em>flutter kick</em>)</li>
+                <li>Mengambil benda di dasar kolam</li>
+                <li>Cara berdiri &amp; naik ke pinggir kolam dengan aman</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Intermediate -->
+          <article class="program-card program-featured reveal">
+            <div class="program-top">
+              <span class="program-level">Level 02</span>
+              <h3>Intermediate</h3>
+              <p class="program-focus">Fokus: Koordinasi Gerakan &amp; Teknik Dasar</p>
+            </div>
+            <p class="program-desc">Pada tahap ini peserta mulai mempelajari teknik renang secara terstruktur. Latihan diarahkan pada koordinasi tangan, kaki, dan pernapasan agar gerakan lebih efisien dan tidak cepat lelah.</p>
+            <div class="program-syllabus">
+              <h4>Yang Dipelajari:</h4>
+              <ul>
+                <li>Teknik dasar Gaya Bebas</li>
+                <li>Teknik dasar Gaya Punggung</li>
+                <li>Teknik dasar Gaya Dada</li>
+                <li>Teknik dasar Gaya Kupu-Kupu</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Advanced -->
+          <article class="program-card reveal">
+            <div class="program-top">
+              <span class="program-level">Level 03</span>
+              <h3>Advanced</h3>
+              <p class="program-focus">Fokus: Efisiensi Teknik &amp; Ketahanan Renang</p>
+            </div>
+            <p class="program-desc">Diperuntukkan bagi peserta yang sudah bisa berenang mandiri. Latihan difokuskan pada penyempurnaan teknik, efisiensi gerakan, serta peningkatan stamina di air.</p>
+            <div class="program-syllabus">
+              <h4>Yang Dipelajari:</h4>
+              <ul>
+                <li>Penyempurnaan <em>Freestyle</em>, <em>Backstroke</em>, <em>Breaststroke</em>, dan <em>Butterfly stroke</em></li>
+                <li>Latihan kecepatan &amp; daya tahan</li>
+                <li>Penguatan teknik tanpa alat bantu</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Alur Latihan -->
+        <div class="process-box reveal">
+          <div class="process-header">
+            <span class="section-tag">Alur Latihan</span>
+            <h3>Proses Pendampingan Terstruktur</h3>
+          </div>
+          <div class="process-steps">
+            <div class="process-step">
+              <span class="step-num">1</span>
+              <h4>Konsultasi</h4>
+              <p>Menentukan tujuan latihan (<em>water confidence</em>, teknik, atau kompetisi).</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">2</span>
+              <h4>Program Personal</h4>
+              <p>Menyusun program latihan yang disesuaikan dengan kemampuan murid.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">3</span>
+              <h4>Sesi Latihan Private</h4>
+              <p>Pendampingan langsung dan koreksi teknik detail di kolam.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">4</span>
+              <h4>Progress Evaluation</h4>
+              <p>Monitoring perkembangan dan penyesuaian target latihan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coaching Team & Tiers -->
+    <section class="section section-soft has-bg-photo" id="pelatih">
+      <img src="assets/activities/bg-7.jpg" alt="" class="section-bg-photo section-bg-photo-light" loading="lazy" decoding="async" aria-hidden="true" onerror="this.style.display='none'" />
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Our Coaching Team</span>
+          <h2>Tim Pelatih Profesional HSC</h2>
+          <p>Setiap pelatih dibina di bawah sistem dan standarisasi langsung oleh Head Coach Bryan untuk menjaga kualitas pengajaran.</p>
+        </div>
+
+        <!-- Interactive Tier Tabs -->
+        <div class="tier-tabs" role="tablist" aria-label="Kategori Pelatih HSC">
+          <button class="tier-tab active" role="tab" aria-selected="true" data-tier="head">Head Coach</button>
+          <button class="tier-tab" role="tab" aria-selected="false" data-tier="performance">Coach Performance</button>
+          <button class="tier-tab" role="tab" aria-selected="false" data-tier="development">Development Coach</button>
+        </div>
+
+        <!-- Panel 1: Head Coach Bryan -->
+        <div class="tier-panel active" id="panel-head" role="tabpanel">
+          <div class="head-coach-layout">
+            <div class="head-coach-photo">
+              <div class="coach-avatar coach-avatar-lg">
+                <img src="assets/coaches/bryan.jpg" alt="Head Coach Bryan" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="avatar-fallback">CB</div>
+              </div>
+              <span class="photo-caption">Head Coach Bryan</span>
+            </div>
+            <div class="head-coach-info">
+              <span class="badge badge-blue">Founder &amp; Program Director (Limited Slot)</span>
+              <h3>Head Coach Bryan</h3>
+              <p>Coach Bryan adalah Founder dan Head Coach HEROES Swimming Courses yang secara langsung merancang sistem dan kurikulum pelatihan HSC. Dirancang untuk murid yang ingin berkembang lebih cepat melalui pendekatan personal, koreksi teknik detail, serta pembentukan mental disiplin olahraga.</p>
+              <div class="focus-grid">
+                <div class="focus-pill">Technical correction &amp; stroke refinement</div>
+                <div class="focus-pill">Pembentukan teknik yang rapi dan efisien</div>
+                <div class="focus-pill">Peningkatan performa &amp; kesiapan lomba</div>
+                <div class="focus-pill">Evaluasi &amp; standarisasi seluruh coach HEROES</div>
+              </div>
+              <p class="tier-note">Cocok untuk murid yang memiliki target progres maksimal maupun persiapan lomba.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Coach Performance -->
+        <div class="tier-panel" id="panel-performance" role="tabpanel">
+          <div class="tier-overview">
+            <div class="tier-desc">
+              <span class="badge badge-blue">Di Bawah Supervisi Head Coach Bryan</span>
+              <h3>Apa itu Coaching Coach Performance?</h3>
+              <p>Performance Coach adalah coach pilihan yang telah melewati proses training internal dan evaluasi langsung dari Head Coach. Mereka memiliki standar teknik, metode pengajaran, serta pendekatan komunikasi yang profesional sesuai sistem HEROES. Pilar utama operasional HEROES bagi murid yang ingin progres stabil dan terarah.</p>
+              <div class="focus-grid">
+                <div class="focus-pill">Pembentukan teknik gaya renang yang benar</div>
+                <div class="focus-pill">Konsistensi progress setiap murid</div>
+                <div class="focus-pill">Penguatan endurance &amp; koordinasi</div>
+                <div class="focus-pill">Persiapan level lanjutan</div>
+              </div>
+            </div>
+            <div class="coach-roster">
+              <div class="coach-chip">
+                <div class="coach-avatar">
+                  <img src="assets/coaches/ella.jpg" alt="Coach Ella" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                  <div class="avatar-fallback">CE</div>
+                </div>
+                <strong>Coach Ella</strong>
+                <small>Performance Coach</small>
+              </div>
+              <div class="coach-chip">
+                <div class="coach-avatar">
+                  <img src="assets/coaches/deryl.jpg" alt="Coach Deryl" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                  <div class="avatar-fallback">CD</div>
+                </div>
+                <strong>Coach Deryl</strong>
+                <small>Performance Coach</small>
+              </div>
+              <div class="coach-chip">
+                <div class="coach-avatar">
+                  <img src="assets/coaches/kayla.jpg" alt="Coach Kayla" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                  <div class="avatar-fallback">CK</div>
+                </div>
+                <strong>Coach Kayla</strong>
+                <small>Performance Coach</small>
+              </div>
+              <div class="coach-chip">
+                <div class="coach-avatar">
+                  <img src="assets/coaches/sultan.jpg" alt="Coach Sultan" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                  <div class="avatar-fallback">CS</div>
+                </div>
+                <strong>Coach Sultan</strong>
+                <small>Performance Coach</small>
+              </div>
+              <div class="coach-chip">
+                <div class="coach-avatar">
+                  <img src="assets/coaches/alif.jpg" alt="Coach Alif" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                  <div class="avatar-fallback">CA</div>
+                </div>
+                <strong>Coach Alif</strong>
+                <small>Performance Coach</small>
+              </div>
+              <div class="coach-chip">
+                <div class="coach-avatar">
+                  <img src="assets/coaches/erman.jpg" alt="Coach Erman" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                  <div class="avatar-fallback">CE</div>
+                </div>
+                <strong>Coach Erman</strong>
+                <small>Performance Coach</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3: Development Coach -->
+        <div class="tier-panel" id="panel-development" role="tabpanel">
+          <div class="tier-overview">
+            <div class="tier-desc">
+              <span class="badge badge-blue">Di Bawah Supervisi Head Coach Bryan</span>
+              <h3>Apa itu Coaching Development Coach?</h3>
+              <p>Development Coach adalah coach yang fokus pada tahap dasar dan pembentukan fondasi awal kemampuan renang. Murid akan dibimbing memahami teknik dasar, <em>water confidence</em> &amp; kebiasaan gerakan yang benar sejak awal. Sangat cocok untuk murid pemula atau tahap awal pembelajaran.</p>
+              <div class="focus-grid">
+                <div class="focus-pill">Adaptasi air &amp; water confidence</div>
+                <div class="focus-pill">Basic kicking &amp; breathing</div>
+                <div class="focus-pill">Pembentukan streamline &amp; koordinasi dasar</div>
+                <div class="focus-pill">Membangun keberanian &amp; kenyamanan di air</div>
+              </div>
+            </div>
+            <div class="coach-roster">
+              <div class="coach-chip">
+                <div class="coach-avatar">
+                  <img src="assets/coaches/ghina.jpg" alt="Coach Ghina" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                  <div class="avatar-fallback">CG</div>
+                </div>
+                <strong>Coach Ghina</strong>
+                <small>Development Coach</small>
+              </div>
+              <div class="coach-chip">
+                <div class="coach-avatar">
+                  <img src="assets/coaches/faisal.jpg" alt="Coach Faisal" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                  <div class="avatar-fallback">CF</div>
+                </div>
+                <strong>Coach Faisal</strong>
+                <small>Development Coach</small>
+              </div>
+              <div class="coach-chip">
+                <div class="coach-avatar">
+                  <img src="assets/coaches/rayu.jpg" alt="Coach Rayu" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                  <div class="avatar-fallback">CR</div>
+                </div>
+                <strong>Coach Rayu</strong>
+                <small>Development Coach</small>
+              </div>
+              <div class="coach-chip">
+                <div class="coach-avatar">
+                  <img src="assets/coaches/tiara.jpg" alt="Coach Tiara" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                  <div class="avatar-fallback">CT</div>
+                </div>
+                <strong>Coach Tiara</strong>
+                <small>Development Coach</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeri Kegiatan -->
+    <section class="section has-bg-photo" id="galeri">
+      <img src="assets/activities/bg-8.jpg" alt="" class="section-bg-photo section-bg-photo-light" loading="lazy" decoding="async" aria-hidden="true" onerror="this.style.display='none'" />
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Activity Gallery</span>
+          <h2>Galeri Kegiatan &amp; Latihan HeroSquad</h2>
+          <p>Momen latihan privat di kolam rumah, pembinaan teknik, hingga partisipasi murid dalam <em>fun swimming</em> dan kompetisi.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card reveal">
+            <div class="gallery-media">
+              <img src="assets/activities/kegiatan-1.jpg" alt="Latihan Private di Kolam Pribadi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="gallery-placeholder">
+                <span>01</span>
+                <strong>Latihan Home Service</strong>
+              </div>
+            </div>
+            <figcaption>
+              <h4>Pendampingan Personal di Kolam Rumah</h4>
+              <p>Sesi latihan privat yang aman, nyaman, dan fokus membangun rasa percaya diri di air.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <div class="gallery-media">
+              <img src="assets/activities/kegiatan-2.jpg" alt="Fun Swimming dan Kompetisi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="gallery-placeholder">
+                <span>02</span>
+                <strong>Fun Swimming &amp; Kompetisi</strong>
+              </div>
+            </div>
+            <figcaption>
+              <h4>Fun Swimming &amp; Kejuaraan</h4>
+              <p>Apresiasi proses belajar murid melalui ajang fun swimming dan perlombaan renang.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <div class="gallery-media">
+              <img src="assets/activities/kegiatan-3.jpg" alt="Adaptasi Air dan Water Confidence" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="gallery-placeholder">
+                <span>03</span>
+                <strong>Water Confidence</strong>
+              </div>
+            </div>
+            <figcaption>
+              <h4>Adaptasi Air Bertahap</h4>
+              <p>Membantu murid pemula mengenal air tanpa tekanan hingga berani mengapung dan meluncur.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <div class="gallery-media">
+              <img src="assets/activities/kegiatan-4.jpg" alt="Pembinaan Teknik Gaya Renang" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="gallery-placeholder">
+                <span>04</span>
+                <strong>Koreksi Teknik</strong>
+              </div>
+            </div>
+            <figcaption>
+              <h4>Koreksi Teknik &amp; Koordinasi</h4>
+              <p>Latihan koordinasi napas, tangan, dan kaki agar gerakan renang semakin efisien.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <div class="gallery-media">
+              <img src="assets/activities/kegiatan-5.jpg" alt="Apresiasi Sertifikat dan Medali Murid" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="gallery-placeholder">
+                <span>05</span>
+                <strong>Prestasi Murid</strong>
+              </div>
+            </div>
+            <figcaption>
+              <h4>Pencapaian &amp; Sertifikasi</h4>
+              <p>Merayakan setiap progres dan prestasi murid bersama coach dan orang tua.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <div class="gallery-media">
+              <img src="assets/activities/kegiatan-6.jpg" alt="Kebersamaan Tim Pelatih HSC" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="gallery-placeholder">
+                <span>06</span>
+                <strong>HeroSquad Team</strong>
+              </div>
+            </div>
+            <figcaption>
+              <h4>Standarisasi &amp; Kebersamaan Tim</h4>
+              <p>Tim pelatih HSC yang solid, ramah anak, dan terstandarisasi di bawah Head Coach Bryan.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section class="section cta-section" id="kontak">
+      <div class="container">
+        <div class="cta-card has-bg-photo reveal">
+          <img src="assets/activities/bg-4.jpg" alt="" class="section-bg-photo" loading="lazy" decoding="async" aria-hidden="true" onerror="this.style.display='none'" />
+          <div class="cta-text">
+            <span class="badge badge-light">#BeAHeroInWater</span>
+            <h2>Siap Mulai Latihan Renang di Kolam Pribadi Anda?</h2>
+            <p>Konsultasikan kebutuhan belajar renang anak maupun dewasa (Private, Semi Private, Group, atau Adult) bersama tim kami. Kami bantu rekomendasikan program dan coach yang paling sesuai.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="https://wa.me/6285775622081?text=Halo%20Heroes%20Swimming%20Courses%2C%20saya%20ingin%20tanya%20program%20dan%20jadwal%20les%20renang." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              Chat WhatsApp: +62 857-7562-2081
+            </a>
+            <a href="https://instagram.com/heroesswimmingcourses" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-lg">
+              Instagram @heroesswimmingcourses
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <strong>Heroes Swimming Courses (HSC)</strong>
+        <p>Exclusive Home Service Swimming Courses • Terafiliasi Akuatik Indonesia</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://wa.me/6285775622081" target="_blank" rel="noopener noreferrer">+62 857-7562-2081</a>
+        <a href="https://instagram.com/heroesswimmingcourses" target="_blank" rel="noopener noreferrer">@heroesswimmingcourses</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
