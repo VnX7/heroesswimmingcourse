@@ -1,10 +1,12 @@
 // Dark mode toggle
 const themeToggle = document.getElementById("themeToggle");
+const themeLabel = document.getElementById("themeLabel");
 const savedTheme = localStorage.getItem("hsc-theme");
 
 if (savedTheme === "dark") {
   document.documentElement.setAttribute("data-theme", "dark");
   themeToggle.setAttribute("aria-label", "Aktifkan mode terang");
+  if (themeLabel) themeLabel.textContent = "Light";
 }
 
 themeToggle.addEventListener("click", () => {
@@ -13,10 +15,12 @@ themeToggle.addEventListener("click", () => {
     document.documentElement.removeAttribute("data-theme");
     localStorage.setItem("hsc-theme", "light");
     themeToggle.setAttribute("aria-label", "Aktifkan mode gelap");
+    if (themeLabel) themeLabel.textContent = "Dark";
   } else {
     document.documentElement.setAttribute("data-theme", "dark");
     localStorage.setItem("hsc-theme", "dark");
     themeToggle.setAttribute("aria-label", "Aktifkan mode terang");
+    if (themeLabel) themeLabel.textContent = "Light";
   }
 });
 
