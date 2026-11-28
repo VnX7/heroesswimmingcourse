@@ -1,3 +1,25 @@
+// Dark mode toggle
+const themeToggle = document.getElementById("themeToggle");
+const savedTheme = localStorage.getItem("hsc-theme");
+
+if (savedTheme === "dark") {
+  document.documentElement.setAttribute("data-theme", "dark");
+  themeToggle.setAttribute("aria-label", "Aktifkan mode terang");
+}
+
+themeToggle.addEventListener("click", () => {
+  const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+  if (isDark) {
+    document.documentElement.removeAttribute("data-theme");
+    localStorage.setItem("hsc-theme", "light");
+    themeToggle.setAttribute("aria-label", "Aktifkan mode gelap");
+  } else {
+    document.documentElement.setAttribute("data-theme", "dark");
+    localStorage.setItem("hsc-theme", "dark");
+    themeToggle.setAttribute("aria-label", "Aktifkan mode terang");
+  }
+});
+
 // Navbar scroll state
 const navbar = document.getElementById("navbar");
 window.addEventListener("scroll", () => {
