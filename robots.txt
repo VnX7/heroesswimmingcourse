@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heroesswimmingcourse.netlify.app/sitemap.xml
